@@ -1,0 +1,1 @@
+codex-theme-v1:{"codeThemeId":"gruvbox","theme":{"accent":"#e07838","contrast":65,"fonts":{"code":null,"ui":null},"ink":"#e8e7e1","opaqueWindows":true,"semanticColors":{"diffAdded":"#a0c088","diffRemoved":"#c86878","skill":"#b888c8"},"surface":"#1c1c1b"},"variant":"dark"}
